@@ -1,0 +1,16 @@
+{
+  "name": "osv-test-plugin",
+  "description": "Marketplace hosting osv-test-plugin, a test plugin with skills, a hook, and a local MCP server",
+  "owner": {
+    "name": "osv-ant",
+    "url": "https://github.com/osv-ant"
+  },
+  "plugins": [
+    {
+      "name": "osv-test-plugin",
+      "description": "Test plugin with sample skills, a SessionStart hook, and a local MCP server",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

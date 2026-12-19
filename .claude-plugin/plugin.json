@@ -1,0 +1,21 @@
+{
+  "name": "osv-test-plugin",
+  "version": "0.1.0",
+  "description": "Test plugin with sample skills, a SessionStart hook, and a local MCP server, for exercising plugin install, review and MCP submission flows",
+  "icon": "./logo.svg",
+  "author": {
+    "name": "osv-ant",
+    "url": "https://github.com/osv-ant"
+  },
+  "homepage": "https://github.com/osv-ant/osv-test-plugin",
+  "repository": "https://github.com/osv-ant/osv-test-plugin",
+  "privacyPolicyUrl": "https://github.com/osv-ant/osv-test-plugin/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "test",
+    "example",
+    "skills",
+    "hooks",
+    "mcp"
+  ]
+}
